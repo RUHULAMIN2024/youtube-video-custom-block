@@ -5,7 +5,6 @@
 	"version": "0.1.0",
 	"title": "Youtube Video",
 	"category": "media",
-	"icon": "video-alt",
 	"description": "A custom block for displaying a YouTube video.",
 	"example": {},
 	"attributes": {
@@ -29,6 +28,7 @@
 			"custom": true
 
 		},
+		"html": false,
 		"spacing": {
 			"margin": true,
 			"padding": true,
@@ -42,9 +42,6 @@
 			"textDecoration": true
 		}
 	},
-	"textdomain": "block1",
-	"editorScript": "file:./index.js",
-	"editorStyle": "file:./index.css",
-	"style": "file:./style-index.css",
-	"viewScript": "file:./view.js"
+	"textdomain": "youtube-video",
+	"editorScript": "file:./index.js"
 }

@@ -1,6 +1,6 @@
 /******/ (() => { // webpackBootstrap
 /*!****************************!*\
-  !*** ./src/block1/view.js ***!
+  !*** ./src/youtube-video/view.js ***!
   \****************************/
 /**
  * Use this file for JavaScript code that you want to run in the front-end
@@ -25,7 +25,7 @@
  */
 
 /* eslint-disable no-console */
-console.log('Hello World! (from create-block-block1 block)');
+console.log('Hello World! (from create-block-youtube-video block)');
 /* eslint-enable no-console */
 /******/ })()
 ;

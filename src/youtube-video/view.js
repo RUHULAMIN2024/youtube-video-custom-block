@@ -21,5 +21,5 @@
  */
 
 /* eslint-disable no-console */
-console.log( 'Hello World! (from create-block-block1 block)' );
+console.log( 'Hello World! (from create-block-youtube-video block)' );
 /* eslint-enable no-console */

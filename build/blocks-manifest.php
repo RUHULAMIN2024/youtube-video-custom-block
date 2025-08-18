@@ -1,7 +1,7 @@
 <?php
 // This file is generated. Do not modify it manually.
 return array(
-	'block1' => array(
+	'youtube-video' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
 		'name' => 'create-block/youtube-video',
@@ -45,7 +45,7 @@ return array(
 				'textDecoration' => true
 			)
 		),
-		'textdomain' => 'block1',
+		'textdomain' => 'youtube-video',
 		'editorScript' => 'file:./index.js',
 		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css',

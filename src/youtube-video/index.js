@@ -28,8 +28,12 @@ import metadata from './block.json';
  */
 registerBlockType( metadata.name, {
 
+	icon:{
+		src: video-alt,
+	},
 
 // icon:{
+
 // 	src:(<svg
 //   xmlns="http://www.w3.org/2000/svg"
 //   width={16}

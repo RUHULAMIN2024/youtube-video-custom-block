@@ -2,19 +2,19 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ "./src/block1/block.json":
+/***/ "./src/youtube-video/block.json":
 /*!*******************************!*\
-  !*** ./src/block1/block.json ***!
+  !*** ./src/youtube-video/block.json ***!
   \*******************************/
 /***/ ((module) => {
 
-module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/youtube-video","version":"0.1.0","title":"Youtube Video","category":"media","icon":"video-alt","description":"A custom block for displaying a YouTube video.","example":{},"attributes":{"editingMode":{"type":"boolean","default":true},"vedioId":{"type":"string"}},"supports":{"anchor":true,"align":true,"color":{"background":true,"text":true,"link":true,"gradients":true,"custom":true},"spacing":{"margin":true,"padding":true,"blockGap":true},"typography":{"fontSize":true,"lineHeight":true,"fontFamily":true,"textTransform":true,"textDecoration":true}},"textdomain":"block1","editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css","viewScript":"file:./view.js"}');
+module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/youtube-video","version":"0.1.0","title":"Youtube Video","category":"media","icon":"video-alt","description":"A custom block for displaying a YouTube video.","example":{},"attributes":{"editingMode":{"type":"boolean","default":true},"vedioId":{"type":"string"}},"supports":{"anchor":true,"align":true,"color":{"background":true,"text":true,"link":true,"gradients":true,"custom":true},"spacing":{"margin":true,"padding":true,"blockGap":true},"typography":{"fontSize":true,"lineHeight":true,"fontFamily":true,"textTransform":true,"textDecoration":true}},"textdomain":"youtube-video","editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css","viewScript":"file:./view.js"}');
 
 /***/ }),
 
-/***/ "./src/block1/edit.js":
+/***/ "./src/youtube-video/edit.js":
 /*!****************************!*\
-  !*** ./src/block1/edit.js ***!
+  !*** ./src/youtube-video/edit.js ***!
   \****************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -28,7 +28,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _wordpress_block_editor__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var _wordpress_components__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @wordpress/components */ "@wordpress/components");
 /* harmony import */ var _wordpress_components__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_wordpress_components__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var _editor_scss__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./editor.scss */ "./src/block1/editor.scss");
+/* harmony import */ var _editor_scss__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./editor.scss */ "./src/youtube-video/editor.scss");
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! react/jsx-runtime */ "react/jsx-runtime");
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_4__);
 /**
@@ -131,9 +131,9 @@ function Edit({
 
 /***/ }),
 
-/***/ "./src/block1/editor.scss":
+/***/ "./src/youtube-video/editor.scss":
 /*!********************************!*\
-  !*** ./src/block1/editor.scss ***!
+  !*** ./src/youtube-video/editor.scss ***!
   \********************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -143,19 +143,19 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ "./src/block1/index.js":
+/***/ "./src/youtube-video/index.js":
 /*!*****************************!*\
-  !*** ./src/block1/index.js ***!
+  !*** ./src/youtube-video/index.js ***!
   \*****************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _wordpress_blocks__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @wordpress/blocks */ "@wordpress/blocks");
 /* harmony import */ var _wordpress_blocks__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_wordpress_blocks__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _style_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./style.scss */ "./src/block1/style.scss");
-/* harmony import */ var _edit__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./edit */ "./src/block1/edit.js");
-/* harmony import */ var _save__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./save */ "./src/block1/save.js");
-/* harmony import */ var _block_json__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./block.json */ "./src/block1/block.json");
+/* harmony import */ var _style_scss__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./style.scss */ "./src/youtube-video/style.scss");
+/* harmony import */ var _edit__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./edit */ "./src/youtube-video/edit.js");
+/* harmony import */ var _save__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./save */ "./src/youtube-video/save.js");
+/* harmony import */ var _block_json__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./block.json */ "./src/youtube-video/block.json");
 /**
  * Registers a new block provided a unique name and an object defining its behavior.
  *
@@ -212,9 +212,9 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ "./src/block1/save.js":
+/***/ "./src/youtube-video/save.js":
 /*!****************************!*\
-  !*** ./src/block1/save.js ***!
+  !*** ./src/youtube-video/save.js ***!
   \****************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -268,9 +268,9 @@ function save({
 
 /***/ }),
 
-/***/ "./src/block1/style.scss":
+/***/ "./src/youtube-video/style.scss":
 /*!*******************************!*\
-  !*** ./src/block1/style.scss ***!
+  !*** ./src/youtube-video/style.scss ***!
   \*******************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
@@ -440,8 +440,8 @@ module.exports = window["ReactJSXRuntime"];
 /******/ 		// undefined = chunk not loaded, null = chunk preloaded/prefetched
 /******/ 		// [resolve, reject, Promise] = chunk loading, 0 = chunk loaded
 /******/ 		var installedChunks = {
-/******/ 			"block1/index": 0,
-/******/ 			"block1/style-index": 0
+/******/ 			"youtube-video/index": 0,
+/******/ 			"youtube-video/style-index": 0
 /******/ 		};
 /******/ 		
 /******/ 		// no chunk on demand loading
@@ -481,7 +481,7 @@ module.exports = window["ReactJSXRuntime"];
 /******/ 			return __webpack_require__.O(result);
 /******/ 		}
 /******/ 		
-/******/ 		var chunkLoadingGlobal = globalThis["webpackChunkblock1"] = globalThis["webpackChunkblock1"] || [];
+/******/ 		var chunkLoadingGlobal = globalThis["webpackChunkyoutube-video"] = globalThis["webpackChunkyoutube-video"] || [];
 /******/ 		chunkLoadingGlobal.forEach(webpackJsonpCallback.bind(null, 0));
 /******/ 		chunkLoadingGlobal.push = webpackJsonpCallback.bind(null, chunkLoadingGlobal.push.bind(chunkLoadingGlobal));
 /******/ 	})();
@@ -491,7 +491,7 @@ module.exports = window["ReactJSXRuntime"];
 /******/ 	// startup
 /******/ 	// Load entry module and return exports
 /******/ 	// This entry module depends on other loaded chunks and execution need to be delayed
-/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["block1/style-index"], () => (__webpack_require__("./src/block1/index.js")))
+/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["youtube-video/style-index"], () => (__webpack_require__("./src/youtube-video/index.js")))
 /******/ 	__webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 /******/ 	
 /******/ })()
