@@ -3,19 +3,19 @@
 /******/ 	var __webpack_modules__ = ({
 
 /***/ "./src/youtube-video/block.json":
-/*!*******************************!*\
+/*!**************************************!*\
   !*** ./src/youtube-video/block.json ***!
-  \*******************************/
+  \**************************************/
 /***/ ((module) => {
 
-module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/youtube-video","version":"0.1.0","title":"Youtube Video","category":"media","icon":"video-alt","description":"A custom block for displaying a YouTube video.","example":{},"attributes":{"editingMode":{"type":"boolean","default":true},"vedioId":{"type":"string"}},"supports":{"anchor":true,"align":true,"color":{"background":true,"text":true,"link":true,"gradients":true,"custom":true},"spacing":{"margin":true,"padding":true,"blockGap":true},"typography":{"fontSize":true,"lineHeight":true,"fontFamily":true,"textTransform":true,"textDecoration":true}},"textdomain":"youtube-video","editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css","viewScript":"file:./view.js"}');
+module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/block1","version":"0.1.0","title":"Youtube Video","category":"media","description":"A custom block for displaying a YouTube video.","example":{},"attributes":{"editingMode":{"type":"boolean","default":true},"vedioId":{"type":"string"}},"supports":{"anchor":true,"align":true,"color":{"background":true,"text":true,"link":true,"gradients":true,"custom":true},"html":false,"spacing":{"margin":true,"padding":true,"blockGap":true},"typography":{"fontSize":true,"lineHeight":true,"fontFamily":true,"textTransform":true,"textDecoration":true}},"textdomain":"block1","editorScript":"file:./index.js"}');
 
 /***/ }),
 
 /***/ "./src/youtube-video/edit.js":
-/*!****************************!*\
+/*!***********************************!*\
   !*** ./src/youtube-video/edit.js ***!
-  \****************************/
+  \***********************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 __webpack_require__.r(__webpack_exports__);
@@ -132,9 +132,9 @@ function Edit({
 /***/ }),
 
 /***/ "./src/youtube-video/editor.scss":
-/*!********************************!*\
+/*!***************************************!*\
   !*** ./src/youtube-video/editor.scss ***!
-  \********************************/
+  \***************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 __webpack_require__.r(__webpack_exports__);
@@ -144,9 +144,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ }),
 
 /***/ "./src/youtube-video/index.js":
-/*!*****************************!*\
+/*!************************************!*\
   !*** ./src/youtube-video/index.js ***!
-  \*****************************/
+  \************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 __webpack_require__.r(__webpack_exports__);
@@ -185,7 +185,11 @@ __webpack_require__.r(__webpack_exports__);
  * @see https://developer.wordpress.org/block-editor/reference-guides/block-api/block-registration/
  */
 (0,_wordpress_blocks__WEBPACK_IMPORTED_MODULE_0__.registerBlockType)(_block_json__WEBPACK_IMPORTED_MODULE_4__.name, {
+  icon: {
+    src: video - alt
+  },
   // icon:{
+
   // 	src:(<svg
   //   xmlns="http://www.w3.org/2000/svg"
   //   width={16}
@@ -213,9 +217,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ }),
 
 /***/ "./src/youtube-video/save.js":
-/*!****************************!*\
+/*!***********************************!*\
   !*** ./src/youtube-video/save.js ***!
-  \****************************/
+  \***********************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 __webpack_require__.r(__webpack_exports__);
@@ -269,9 +273,9 @@ function save({
 /***/ }),
 
 /***/ "./src/youtube-video/style.scss":
-/*!*******************************!*\
+/*!**************************************!*\
   !*** ./src/youtube-video/style.scss ***!
-  \*******************************/
+  \**************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 __webpack_require__.r(__webpack_exports__);
@@ -481,7 +485,7 @@ module.exports = window["ReactJSXRuntime"];
 /******/ 			return __webpack_require__.O(result);
 /******/ 		}
 /******/ 		
-/******/ 		var chunkLoadingGlobal = globalThis["webpackChunkyoutube-video"] = globalThis["webpackChunkyoutube-video"] || [];
+/******/ 		var chunkLoadingGlobal = globalThis["webpackChunkyoutube_video"] = globalThis["webpackChunkyoutube_video"] || [];
 /******/ 		chunkLoadingGlobal.forEach(webpackJsonpCallback.bind(null, 0));
 /******/ 		chunkLoadingGlobal.push = webpackJsonpCallback.bind(null, chunkLoadingGlobal.push.bind(chunkLoadingGlobal));
 /******/ 	})();

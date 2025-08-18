@@ -4,11 +4,10 @@ return array(
 	'youtube-video' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
-		'name' => 'create-block/youtube-video',
+		'name' => 'create-block/block1',
 		'version' => '0.1.0',
 		'title' => 'Youtube Video',
 		'category' => 'media',
-		'icon' => 'video-alt',
 		'description' => 'A custom block for displaying a YouTube video.',
 		'example' => array(
 			
@@ -32,6 +31,7 @@ return array(
 				'gradients' => true,
 				'custom' => true
 			),
+			'html' => false,
 			'spacing' => array(
 				'margin' => true,
 				'padding' => true,
@@ -45,10 +45,7 @@ return array(
 				'textDecoration' => true
 			)
 		),
-		'textdomain' => 'youtube-video',
-		'editorScript' => 'file:./index.js',
-		'editorStyle' => 'file:./index.css',
-		'style' => 'file:./style-index.css',
-		'viewScript' => 'file:./view.js'
+		'textdomain' => 'block1',
+		'editorScript' => 'file:./index.js'
 	)
 );
